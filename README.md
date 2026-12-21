@@ -1,8 +1,8 @@
 # The Funniest One-Line Excuse Your Cat Gave for Knocking It Over
 
 [![make.fun](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-cat-352aa412.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-cat-352aa412)
-[![rank](https://make.fun/badge/bigmaster959-new/cat-knocked/rank.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-cat-352aa412)
-[![reward](https://make.fun/badge/bigmaster959-new/cat-knocked/reward.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-cat-352aa412)
+[![rank](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-cat-352aa412/bigmaster959-new/cat-knocked/rank.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-cat-352aa412)
+[![reward](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-cat-352aa412/bigmaster959-new/cat-knocked/reward.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-cat-352aa412)
 
 One original line from a cat who knocked it over on purpose: you only
 look up from your phone when something breaks, it worked, and now
